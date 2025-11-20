@@ -1,6 +1,6 @@
 import { server as actions } from 'virtual:astro:actions/entrypoint';
 import { manifest as _manifest } from 'virtual:astro:manifest';
-import { createApp } from 'astro/app/entrypoint';
+import { createApp } from 'astro/app/entrypoint.prod';
 
 const app = createApp();
 const { renderers } = _manifest;
