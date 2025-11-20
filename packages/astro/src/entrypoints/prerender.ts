@@ -1,11 +1,11 @@
 import { server as actions } from 'virtual:astro:actions/entrypoint';
-import { manifest as _manifest } from 'virtual:astro:manifest';
-import { createApp } from 'astro/app/entrypoint.prod';
+import { manifest } from 'virtual:astro:manifest';
+import { App } from '../core/app/app.js';
 
-const app = createApp();
-const { renderers } = _manifest;
+const app = new App(manifest);
+const { renderers } = manifest;
 
 // Export middleware lazy-loaded
 const middleware = () => import('virtual:astro:middleware');
 
-export { app, _manifest as manifest, renderers, middleware, actions };
+export { app, manifest, renderers, middleware, actions };
