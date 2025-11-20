@@ -1,6 +1,6 @@
 import { server as actions } from 'virtual:astro:actions/entrypoint';
 import { manifest } from 'virtual:astro:manifest';
-import { App } from '../core/app/app.js';
+import { App } from '../core/app/index.js';
 
 const app = new App(manifest);
 const { renderers } = manifest;
